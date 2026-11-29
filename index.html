@@ -1,0 +1,1176 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fâ Olouwo ASHÊWA - Marabout très puissant du monde. Consultation du Fâ, retour affectif, protection spirituelle, chance et déblocage. Contact direct WhatsApp et Email.">
+    <title>Fâ Olouwo ASHÊWA | Marabout très puissant du monde</title>
+    
+    <!-- Chargement de Tailwind CSS pour une mise en page ultra-rapide et responsive -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Polices Google Fonts : Cinzel pour la noblesse des titres et Inter pour une lisibilité parfaite -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icônes Font Awesome pour les symboles WhatsApp, Email, Étoiles, etc. -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Configuration personnalisée Tailwind pour la palette Noir & Jaune Foncé / Doré -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian: '#080808',
+                        charcoal: '#121212',
+                        carddark: '#18181b',
+                        gold: {
+                            light: '#facc15',
+                            DEFAULT: '#d4af37',
+                            dark: '#b4860b',
+                            deep: '#854d0e'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['Cinzel', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Animations subtiles pour les flammes de bougies et l'aura sacrée */
+        @keyframes flicker {
+            0%, 100% { transform: scale(1) opacity(0.95); }
+            50% { transform: scale(1.06) opacity(1); }
+        }
+        @keyframes pulseGlow {
+            0%, 100% { opacity: 0.35; }
+            50% { opacity: 0.65; }
+        }
+        .flame-anim {
+            transform-origin: center bottom;
+            animation: flicker 2.8s infinite ease-in-out;
+        }
+        .aura-anim {
+            animation: pulseGlow 4s infinite ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-obsidian text-gray-100 font-sans antialiased selection:bg-gold selection:text-obsidian overflow-x-hidden">
+
+    <!-- Lien d'évitement pour l'accessibilité clavier et lecteurs d'écran -->
+    <a href="#accueil" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:bg-gold focus:text-obsidian focus:px-4 focus:py-2 focus:rounded-lg focus:font-bold">
+        Aller directement au contenu principal
+    </a>
+
+    <!-- ==================== BARRE DE NAVIGATION FIXE ==================== -->
+    <header class="fixed top-0 left-0 right-0 z-40 bg-obsidian/95 backdrop-blur-md border-b border-gold/25">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- Identité / Logo -->
+                <a href="#accueil" class="flex items-center gap-3 group focus:outline-none focus:ring-2 focus:ring-gold rounded-lg p-1">
+                    <div class="w-11 h-11 rounded-full bg-gradient-to-br from-gold-light via-gold to-gold-dark flex items-center justify-center text-obsidian shadow-lg shadow-gold/20 group-hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-sun text-xl"></i>
+                    </div>
+                    <div>
+                        <span class="block font-serif font-bold text-lg sm:text-xl tracking-wide text-gold">Fâ Olouwo ASHÊWA</span>
+                        <span class="block text-[11px] uppercase tracking-widest text-gray-400">Guidance & Tradition du Fâ</span>
+                    </div>
+                </a>
+
+                <!-- Menu Desktop -->
+                <nav aria-label="Navigation principale" class="hidden md:flex items-center space-x-7">
+                    <a href="#accueil" class="text-sm font-medium text-gray-200 hover:text-gold transition-colors py-2">Accueil</a>
+                    <a href="#a-propos" class="text-sm font-medium text-gray-200 hover:text-gold transition-colors py-2">À propos</a>
+                    <a href="#services" class="text-sm font-medium text-gray-200 hover:text-gold transition-colors py-2">Nos services</a>
+                    <a href="#temoignages" class="text-sm font-medium text-gray-200 hover:text-gold transition-colors py-2">Témoignages</a>
+                    <a href="#contact" class="text-sm font-medium text-gray-200 hover:text-gold transition-colors py-2">Contact</a>
+                </nav>
+
+                <!-- Bouton CTA Rapide Desktop -->
+                <div class="hidden md:flex items-center">
+                    <a href="https://wa.me/233576514924?text=Bonjour%20Ma%C3%AEtre%20F%C3%A2%20Olouwo%20ASH%C3%8AWA%2C%20je%20souhaite%20vous%20consulter." 
+                       target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center gap-2 bg-gradient-to-r from-gold to-gold-dark hover:from-gold-light hover:to-gold text-obsidian font-bold text-sm px-5 py-2.5 rounded-xl shadow-lg shadow-gold/20 transition-all transform hover:-translate-y-0.5 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-obsidian focus:ring-gold">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span>WhatsApp Direct</span>
+                    </a>
+                </div>
+
+                <!-- Bouton Menu Hamburger Mobile (Large zone tactile) -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Ouvrir le menu de navigation"
+                            class="p-3 rounded-xl text-gold hover:bg-charcoal border border-gold/30 focus:outline-none focus:ring-2 focus:ring-gold">
+                        <i id="menu-icon" class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu Déroulant Mobile -->
+        <div id="mobile-menu" class="hidden md:hidden bg-charcoal border-b border-gold/30 px-4 pt-2 pb-6 space-y-2">
+            <a href="#accueil" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-gray-100 hover:bg-obsidian hover:text-gold">Accueil</a>
+            <a href="#a-propos" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-gray-100 hover:bg-obsidian hover:text-gold">À propos</a>
+            <a href="#services" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-gray-100 hover:bg-obsidian hover:text-gold">Nos services</a>
+            <a href="#temoignages" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-gray-100 hover:bg-obsidian hover:text-gold">Témoignages</a>
+            <a href="#contact" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-gray-100 hover:bg-obsidian hover:text-gold">Contact</a>
+            <div class="pt-3 border-t border-gray-800 flex flex-col gap-3">
+                <a href="https://wa.me/233576514924?text=Bonjour%20Ma%C3%AEtre%20F%C3%A2%20Olouwo%20ASH%C3%8AWA%2C%20je%20souhaite%20une%20consultation." 
+                   target="_blank" rel="noopener noreferrer"
+                   class="w-full flex items-center justify-center gap-2 bg-gradient-to-r from-gold to-gold-dark text-obsidian font-bold py-3.5 px-4 rounded-xl shadow-md">
+                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                    <span>Contacter sur WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== 1. SECTION ACCUEIL (HERO) ==================== -->
+    <main>
+        <section id="accueil" class="relative pt-28 pb-20 sm:pt-36 sm:pb-28 lg:pt-40 lg:pb-32 bg-obsidian overflow-hidden">
+            <!-- Arrière-plan atmosphérique avec motif sacré et halo doré -->
+            <div class="absolute inset-0 pointer-events-none">
+                <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(212,175,55,0.16),transparent_60%)]"></div>
+                <div class="absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,rgba(180,134,11,0.12),transparent_55%)]"></div>
+            </div>
+
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    
+                    <!-- Colonne Texte & Conversion (7 colonnes) -->
+                    <div class="lg:col-span-7 text-center lg:text-left">
+                        <!-- Badge de confiance -->
+                        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-charcoal border border-gold/40 text-gold text-xs sm:text-sm font-semibold tracking-wider uppercase mb-6">
+                            <i class="fa-solid fa-star text-gold-light"></i>
+                            <span>Discrétion Absolue • Intervention Mondiale à Distance & Sur Place</span>
+                        </div>
+
+                        <!-- Titre principal H1 -->
+                        <h1 class="font-serif text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-white mb-4 leading-tight">
+                            Fâ Olouwo <span class="text-transparent bg-clip-text bg-gradient-to-r from-gold-light via-gold to-gold-dark">ASHÊWA</span>
+                        </h1>
+
+                        <!-- Sous-titre -->
+                        <p class="font-serif text-xl sm:text-2xl md:text-3xl text-gold font-semibold mb-6">
+                            Marabout très puissant du monde
+                        </p>
+
+                        <!-- Accroche rassurante et claire -->
+                        <p class="max-w-2xl mx-auto lg:mx-0 text-base sm:text-lg text-gray-300 leading-relaxed mb-9">
+                            Consultation authentique du Fâ, rituels sacrés Vodou, retour affectif rapide, protection durable et déblocage de votre destinée. Confiez vos préoccupations à un Maître initié reconnu pour son sérieux et la puissance de ses travaux.
+                        </p>
+
+                        <!-- Boutons d'Action Principaux (CTA) -->
+                        <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                            <a href="https://wa.me/233576514924?text=Bonjour%20Ma%C3%AEtre%20F%C3%A2%20Olouwo%20ASH%C3%8AWA%2C%20je%20viens%20de%20votre%20site%20et%20j'aimerais%20vous%20parler." 
+                               target="_blank" rel="noopener noreferrer"
+                               class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-gradient-to-r from-gold-light via-gold to-gold-dark hover:brightness-110 text-obsidian font-extrabold text-base px-7 py-4 rounded-2xl shadow-xl shadow-gold/25 transition-all transform hover:-translate-y-1 focus:outline-none focus:ring-4 focus:ring-gold/50">
+                                <i class="fa-brands fa-whatsapp text-2xl"></i>
+                                <span>WhatsApp : +233 57 651 4924</span>
+                            </a>
+
+                            <a href="mailto:maitre.fa.olouwoashewa@gmail.com?subject=Demande%20de%20consultation%20-%20F%C3%A2%20Olouwo%20ASH%C3%8AWA"
+                               class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-charcoal hover:bg-zinc-800 text-gold border-2 border-gold/60 hover:border-gold font-bold text-base px-7 py-4 rounded-2xl transition-all transform hover:-translate-y-1 focus:outline-none focus:ring-4 focus:ring-gold/40">
+                                <i class="fa-solid fa-envelope text-xl"></i>
+                                <span>Envoyer un Email</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Colonne Illustration Hero : Prêtre du Fâ officiant devant l'autel sacré (5 colonnes) -->
+                    <div class="lg:col-span-5 flex justify-center">
+                        <div class="relative w-full max-w-md rounded-3xl overflow-hidden border-2 border-gold/50 bg-charcoal shadow-2xl shadow-gold/15">
+                            <!-- Illustration artistique SVG haute définition : Maître Spirituel en tenue rituelle devant l'autel du Fâ -->
+                            <svg viewBox="0 0 500 560" class="w-full h-auto block" role="img" aria-label="Illustration sacrée représentant Maître Fâ Olouwo ASHÊWA en tenue rituelle dorée officiant devant l'autel du Fâ avec bougies, cauris et symboles mystiques">
+                                <defs>
+                                    <radialGradient id="heroAura" cx="50%" cy="38%" r="52%">
+                                        <stop offset="0%" stop-color="#facc15" stop-opacity="0.42"/>
+                                        <stop offset="55%" stop-color="#b4860b" stop-opacity="0.16"/>
+                                        <stop offset="100%" stop-color="#080808" stop-opacity="0.98"/>
+                                    </radialGradient>
+                                    <linearGradient id="goldRobe" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#facc15"/>
+                                        <stop offset="50%" stop-color="#d4af37"/>
+                                        <stop offset="100%" stop-color="#854d0e"/>
+                                    </linearGradient>
+                                    <linearGradient id="darkTunic" x1="0%" y1="0%" x2="0%" y2="100%">
+                                        <stop offset="0%" stop-color="#1c1917"/>
+                                        <stop offset="100%" stop-color="#09090b"/>
+                                    </linearGradient>
+                                    <radialGradient id="candleLight" cx="50%" cy="50%" r="50%">
+                                        <stop offset="0%" stop-color="#fef08a" stop-opacity="0.9"/>
+                                        <stop offset="100%" stop-color="#d4af37" stop-opacity="0"/>
+                                    </radialGradient>
+                                </defs>
+
+                                <!-- Fond nocturne & aura mystique -->
+                                <rect width="500" height="560" fill="#080808"/>
+                                <circle cx="250" cy="215" r="220" fill="url(#heroAura)" class="aura-anim"/>
+
+                                <!-- Cercles géométriques sacrés du Fâ en arrière-plan -->
+                                <circle cx="250" cy="210" r="165" fill="none" stroke="#d4af37" stroke-width="1" stroke-dasharray="6 6" opacity="0.45"/>
+                                <circle cx="250" cy="210" r="130" fill="none" stroke="#facc15" stroke-width="1.5" opacity="0.35"/>
+                                <!-- Signes Odù du Fâ gravés en doré -->
+                                <g stroke="#d4af37" stroke-width="2.5" stroke-linecap="round" opacity="0.55">
+                                    <line x1="95" y1="120" x2="95" y2="132"/><line x1="108" y1="120" x2="108" y2="132"/>
+                                    <line x1="95" y1="142" x2="95" y2="154"/><line x1="108" y1="142" x2="108" y2="154"/>
+                                    <line x1="392" y1="120" x2="392" y2="132"/><line x1="405" y1="120" x2="405" y2="132"/>
+                                    <line x1="392" y1="142" x2="392" y2="154"/><line x1="405" y1="142" x2="405" y2="154"/>
+                                </g>
+
+                                <!-- Silhouette & Tenue Rituelle du Maître Olouwo -->
+                                <!-- Coiffe traditionnelle sacrée (Fila / Couronne d'initié) -->
+                                <path d="M202 155 C202 112, 298 112, 298 155 L292 172 L208 172 Z" fill="url(#goldRobe)"/>
+                                <path d="M208 164 L292 164" stroke="#080808" stroke-width="3"/>
+                                <circle cx="250" cy="138" r="7" fill="#080808" stroke="#fef08a" stroke-width="2"/>
+
+                                <!-- Visage noble en clair-obscur doré -->
+                                <path d="M214 170 C214 222, 230 242, 250 242 C270 242, 286 222, 286 170 Z" fill="#27201c" stroke="#d4af37" stroke-width="1.5"/>
+                                <!-- Marques sacrées & regard concentré -->
+                                <path d="M226 192 Q235 188 243 192" stroke="#facc15" stroke-width="2" fill="none"/>
+                                <path d="M257 192 Q265 188 274 192" stroke="#facc15" stroke-width="2" fill="none"/>
+                                <path d="M242 222 Q250 227 258 222" stroke="#d4af37" stroke-width="1.8" fill="none"/>
+
+                                <!-- Grand Boubou / Toge Rituelle Noire & Broderies Or -->
+                                <path d="M115 440 C125 300, 165 252, 218 244 L250 278 L282 244 C335 252, 375 300, 385 440 Z" fill="url(#darkTunic)" stroke="url(#goldRobe)" stroke-width="2.5"/>
+                                <!-- Colliers sacrés d'initié (Perles d'Ifa / Fâ) -->
+                                <path d="M214 246 Q250 315 286 246" fill="none" stroke="#facc15" stroke-width="4" stroke-dasharray="5 3"/>
+                                <path d="M205 252 Q250 345 295 252" fill="none" stroke="#b4860b" stroke-width="3" stroke-dasharray="4 4"/>
+                                <!-- Broderies géométriques sur la tunique -->
+                                <path d="M250 282 L250 415" stroke="url(#goldRobe)" stroke-width="3"/>
+                                <polygon points="250,305 264,322 250,339 236,322" fill="none" stroke="#facc15" stroke-width="2"/>
+
+                                <!-- Mains du Maître levées en bénédiction / invocation au-dessus de l'autel -->
+                                <path d="M155 340 Q180 375 215 385" stroke="#3f322a" stroke-width="18" stroke-linecap="round" fill="none"/>
+                                <path d="M345 340 Q320 375 285 385" stroke="#3f322a" stroke-width="18" stroke-linecap="round" fill="none"/>
+                                <!-- Bracelets sacrés en cauris -->
+                                <ellipse cx="204" cy="381" rx="6" ry="11" fill="#facc15"/>
+                                <ellipse cx="296" cy="381" rx="6" ry="11" fill="#facc15"/>
+
+                                <!-- Autel Sacré au premier plan -->
+                                <rect x="45" y="425" width="410" height="135" rx="14" fill="#121212" stroke="#d4af37" stroke-width="2"/>
+                                <!-- Plateau de divination Opon Fâ au centre -->
+                                <ellipse cx="250" cy="458" rx="95" ry="28" fill="#1c1917" stroke="url(#goldRobe)" stroke-width="3"/>
+                                <ellipse cx="250" cy="458" rx="75" ry="19" fill="none" stroke="#facc15" stroke-width="1" stroke-dasharray="4 4"/>
+                                <!-- Cauris sacrés disposés sur le plateau -->
+                                <ellipse cx="228" cy="456" rx="7" ry="4" fill="#fef08a"/>
+                                <ellipse cx="246" cy="462" rx="7" ry="4" fill="#fef08a"/>
+                                <ellipse cx="268" cy="455" rx="7" ry="4" fill="#fef08a"/>
+                                <ellipse cx="254" cy="451" rx="6" ry="3.5" fill="#d4af37"/>
+
+                                <!-- Bougie rituelle Gauche -->
+                                <circle cx="105" cy="385" r="34" fill="url(#candleLight)"/>
+                                <rect x="95" y="405" width="20" height="45" rx="3" fill="#fef3c7" stroke="#d4af37" stroke-width="1"/>
+                                <path d="M105 382 Q112 395 105 403 Q98 395 105 382 Z" fill="#facc15" class="flame-anim"/>
+
+                                <!-- Bougie rituelle Droite -->
+                                <circle cx="395" cy="385" r="34" fill="url(#candleLight)"/>
+                                <rect x="385" y="405" width="20" height="45" rx="3" fill="#fef3c7" stroke="#d4af37" stroke-width="1"/>
+                                <path d="M395 382 Q402 395 395 403 Q388 395 395 382 Z" fill="#facc15" class="flame-anim"/>
+
+                                <!-- Légende intégrée en bas de l'œuvre -->
+                                <text x="250" y="518" text-anchor="middle" fill="#d4af37" font-family="Cinzel, serif" font-size="14" font-weight="700" letter-spacing="3">AUTEL SACRÉ DU FÂ • OLOUWO ASHÊWA</text>
+                                <text x="250" y="538" text-anchor="middle" fill="#a1a1aa" font-family="Inter, sans-serif" font-size="11" letter-spacing="1.5">TRADITION ANCESTRALE &amp; HAUTE SPIRITUALITÉ</text>
+                            </svg>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Bandeau de garanties rapides -->
+                <div class="mt-14 pt-8 border-t border-gold/20 grid grid-cols-1 sm:grid-cols-3 gap-6 text-center">
+                    <div class="p-4 rounded-2xl bg-charcoal/60 border border-white/5">
+                        <i class="fa-solid fa-bolt text-gold text-2xl mb-2"></i>
+                        <h2 class="font-bold text-white text-base">Réponse Rapide 7j/7</h2>
+                        <p class="text-sm text-gray-400 mt-1">Prise en charge immédiate sur WhatsApp et Email</p>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-charcoal/60 border border-white/5">
+                        <i class="fa-solid fa-user-shield text-gold text-2xl mb-2"></i>
+                        <h2 class="font-bold text-white text-base">100% Confidentiel</h2>
+                        <p class="text-sm text-gray-400 mt-1">Respect total du secret professionnel et de votre vie privée</p>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-charcoal/60 border border-white/5">
+                        <i class="fa-solid fa-earth-africa text-gold text-2xl mb-2"></i>
+                        <h2 class="font-bold text-white text-base">Partout dans le Monde</h2>
+                        <p class="text-sm text-gray-400 mt-1">Accompagnement efficace à distance ou en présentiel</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 2. SECTION À PROPOS ==================== -->
+        <section id="a-propos" class="py-20 sm:py-28 bg-charcoal border-y border-gold/20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    
+                    <!-- Colonne Visuelle : Scène de Consultation du Fâ (Plateau, Noix de Palme, Cauris) -->
+                    <div class="lg:col-span-5 flex justify-center">
+                        <div class="relative w-full max-w-md rounded-3xl bg-obsidian overflow-hidden border border-gold/40 shadow-2xl shadow-black">
+                            <!-- Scène artistique SVG : Consultation sacrée du Fâ et pratique rituelle -->
+                            <svg viewBox="0 0 460 320" class="w-full h-auto block border-b border-gold/30" role="img" aria-label="Illustration de la consultation sacrée du Fâ avec plateau de divination, chapelet Agumaga, cauris et mains d'initié">
+                                <defs>
+                                    <radialGradient id="faWood" cx="50%" cy="50%" r="50%">
+                                        <stop offset="0%" stop-color="#292524"/>
+                                        <stop offset="80%" stop-color="#141210"/>
+                                        <stop offset="100%" stop-color="#09090b"/>
+                                    </radialGradient>
+                                    <linearGradient id="goldTrim" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#fde047"/>
+                                        <stop offset="50%" stop-color="#d4af37"/>
+                                        <stop offset="100%" stop-color="#854d0e"/>
+                                    </linearGradient>
+                                </defs>
+                                <rect width="460" height="320" fill="#080808"/>
+                                <!-- Halo doré central -->
+                                <circle cx="230" cy="160" r="145" fill="#d4af37" opacity="0.08"/>
+
+                                <!-- Plateau Sacré Opon Fâ vu en perspective -->
+                                <circle cx="230" cy="160" r="122" fill="url(#faWood)" stroke="url(#goldTrim)" stroke-width="5"/>
+                                <circle cx="230" cy="160" r="102" fill="none" stroke="#d4af37" stroke-width="1.5" stroke-dasharray="8 5"/>
+                                
+                                <!-- Poudre sacrée Iyerosun dorée au centre du plateau -->
+                                <circle cx="230" cy="160" r="78" fill="#d4af37" opacity="0.16"/>
+                                
+                                <!-- Tracés divinatoires du Fâ gravés dans la poudre -->
+                                <g stroke="#facc15" stroke-width="3" stroke-linecap="round">
+                                    <line x1="212" y1="125" x2="212" y2="140"/><line x1="248" y1="125" x2="248" y2="140"/>
+                                    <line x1="205" y1="152" x2="218" y2="152"/><line x1="242" y1="152" x2="255" y2="152"/>
+                                    <line x1="212" y1="168" x2="212" y2="183"/><line x1="248" y1="168" x2="248" y2="183"/>
+                                    <line x1="205" y1="195" x2="218" y2="195"/><line x1="242" y1="195" x2="255" y2="195"/>
+                                </g>
+
+                                <!-- Chapelet divinatoire (Agumaga / Opele) posé en arc -->
+                                <path d="M110 230 Q230 285 350 230" fill="none" stroke="#b4860b" stroke-width="3"/>
+                                <ellipse cx="145" cy="245" rx="10" ry="6" transform="rotate(20 145 245)" fill="#1c1917" stroke="#facc15" stroke-width="2"/>
+                                <ellipse cx="195" cy="257" rx="10" ry="6" transform="rotate(8 195 257)" fill="#facc15" stroke="#080808" stroke-width="1.5"/>
+                                <ellipse cx="265" cy="257" rx="10" ry="6" transform="rotate(-8 265 257)" fill="#1c1917" stroke="#facc15" stroke-width="2"/>
+                                <ellipse cx="315" cy="245" rx="10" ry="6" transform="rotate(-20 315 245)" fill="#facc15" stroke="#080808" stroke-width="1.5"/>
+
+                                <!-- Cauris sacrés blancs et dorés autour du plateau -->
+                                <g fill="#fef9c3" stroke="#b4860b" stroke-width="1.2">
+                                    <ellipse cx="95" cy="110" rx="11" ry="7" transform="rotate(-25 95 110)"/>
+                                    <ellipse cx="82" cy="145" rx="11" ry="7" transform="rotate(15 82 145)"/>
+                                    <ellipse cx="368" cy="115" rx="11" ry="7" transform="rotate(30 368 115)"/>
+                                    <ellipse cx="378" cy="152" rx="11" ry="7" transform="rotate(-15 378 152)"/>
+                                </g>
+                            </svg>
+
+                            <div class="p-7 sm:p-8">
+                                <h3 class="font-serif text-2xl font-bold text-center text-gold mb-3">La Sagesse Ancestrale du Fâ</h3>
+                                <p class="text-gray-300 text-center text-sm sm:text-base leading-relaxed mb-6">
+                                    Héritier d'une lignée sacrée d'initiés, <strong class="text-white">Maître Fâ Olouwo ASHÊWA</strong> maîtrise les arts divinatoires du Fâ et les rituels Vodou ancestraux pour éclairer votre chemin et lever durablement vos blocages.
+                                </p>
+                                <div class="space-y-3 border-t border-gold/20 pt-5 text-sm">
+                                    <div class="flex items-center gap-3 text-gray-200">
+                                        <i class="fa-solid fa-check-circle text-gold"></i>
+                                        <span>Diagnostic spirituel précis par le Fâ</span>
+                                    </div>
+                                    <div class="flex items-center gap-3 text-gray-200">
+                                        <i class="fa-solid fa-check-circle text-gold"></i>
+                                        <span>Rituels Vodou authentiques et personnalisés</span>
+                                    </div>
+                                    <div class="flex items-center gap-3 text-gray-200">
+                                        <i class="fa-solid fa-check-circle text-gold"></i>
+                                        <span>Suivi attentif jusqu'à satisfaction complète</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Colonne Texte & Engagement -->
+                    <div class="lg:col-span-7 space-y-6">
+                        <span class="text-gold font-bold uppercase tracking-widest text-sm">À propos du Maître</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight">
+                            Une puissance spirituelle reconnue au service de votre sérénité
+                        </h2>
+                        <p class="text-gray-300 text-base sm:text-lg leading-relaxed">
+                            Face aux épreuves de la vie — rupture sentimentale, échecs répétés, blocages financiers, malchance ou influences négatives — il est essentiel de s'adresser à un guide authentique. <strong class="text-gold">Fâ Olouwo ASHÊWA</strong> met son don héréditaire et sa haute maîtrise du Fâ à votre disposition, où que vous soyez dans le monde.
+                        </p>
+                        <p class="text-gray-300 text-base sm:text-lg leading-relaxed">
+                            Chaque situation est unique : avant toute intervention, le Maître réalise une écoute attentive et une consultation approfondie afin de vous proposer uniquement le travail spirituel adapté à votre cas, dans le plus strict respect et sans jugement.
+                        </p>
+                        
+                        <div class="pt-4 flex flex-wrap gap-4">
+                            <a href="https://wa.me/233576514924?text=Bonjour%20Ma%C3%AEtre%20F%C3%A2%20Olouwo%20ASH%C3%8AWA%2C%20je%20souhaite%20exposer%20ma%20situation%20en%20toute%20discr%C3%A9tion." 
+                               target="_blank" rel="noopener noreferrer"
+                               class="inline-flex items-center gap-3 bg-gold hover:bg-gold-light text-obsidian font-bold px-7 py-3.5 rounded-xl transition-all shadow-lg shadow-gold/20">
+                                <i class="fa-brands fa-whatsapp text-xl"></i>
+                                <span>Discuter directement avec le Maître</span>
+                            </a>
+                            <a href="#services" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl border border-gold/40 text-gold hover:bg-gold/10 font-semibold transition-colors">
+                                <span>Découvrir les domaines d'action</span>
+                                <i class="fa-solid fa-arrow-down"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 3. SECTION NOS SERVICES ==================== -->
+        <section id="services" class="py-20 sm:py-28 bg-obsidian">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <!-- En-tête de section -->
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="text-gold font-bold uppercase tracking-widest text-sm">Nos Domaines d'Intervention</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white mt-2 mb-4">
+                        Des solutions spirituelles ciblées et efficaces
+                    </h2>
+                    <p class="text-gray-300 text-base sm:text-lg">
+                        Chaque travail est accompli selon les règles sacrées de la tradition. Cliquez sur le domaine qui vous concerne pour contacter le Maître sur WhatsApp.
+                    </p>
+                </div>
+
+                <!-- Grille des Services avec visuels rituels illustrés -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                    <!-- Service 1 : Consultation du Fâ -->
+                    <article class="flex flex-col justify-between bg-carddark rounded-3xl overflow-hidden border border-gold/25 hover:border-gold transition-all shadow-xl group">
+                        <div>
+                            <!-- Visuel rituel : Prêtre traçant les signes du Fâ -->
+                            <div class="relative h-44 bg-obsidian border-b border-gold/25 overflow-hidden">
+                                <svg viewBox="0 0 400 180" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" role="img" aria-label="Illustration de la divination du Fâ">
+                                    <rect width="400" height="180" fill="#0a0a0a"/>
+                                    <circle cx="200" cy="90" r="75" fill="#d4af37" opacity="0.14"/>
+                                    <circle cx="200" cy="90" r="58" fill="#18181b" stroke="#d4af37" stroke-width="2.5"/>
+                                    <circle cx="200" cy="90" r="44" fill="none" stroke="#facc15" stroke-width="1" stroke-dasharray="4 4"/>
+                                    <!-- Signes sacrés -->
+                                    <g stroke="#facc15" stroke-width="2.5" stroke-linecap="round">
+                                        <line x1="188" y1="68" x2="188" y2="80"/><line x1="212" y1="68" x2="212" y2="80"/>
+                                        <line x1="188" y1="98" x2="188" y2="110"/><line x1="212" y1="98" x2="212" y2="110"/>
+                                    </g>
+                                    <!-- Cauris autour -->
+                                    <ellipse cx="115" cy="90" rx="10" ry="6" fill="#fef08a"/>
+                                    <ellipse cx="285" cy="90" rx="10" ry="6" fill="#fef08a"/>
+                                </svg>
+                                <span class="absolute top-3 left-3 bg-obsidian/90 border border-gold/40 text-gold text-xs font-bold px-3 py-1 rounded-full">Oracle Sacré</span>
+                            </div>
+                            <div class="p-7 sm:p-8 pb-4">
+                                <h3 class="font-serif text-xl sm:text-2xl font-bold text-white mb-3">
+                                    Consultation & Divination du Fâ
+                                </h3>
+                                <p class="text-gray-300 text-sm sm:text-base leading-relaxed">
+                                    Lecture sacrée de votre signe du Fâ pour dévoiler les causes cachées de vos difficultés, anticiper l'avenir et orienter vos décisions importantes (famille, travail, voyages).
+                                </p>
+                            </div>
+                        </div>
+                        <div class="p-7 sm:p-8 pt-4">
+                            <a href="https://wa.me/233576514924?text=Bonjour%20Ma%C3%AEtre%20F%C3%A2%20Olouwo%20ASH%C3%8AWA%2C%20je%20souhaite%20demander%20conseil%20pour%20une%20Consultation%20du%20F%C3%A2." 
+                               target="_blank" rel="noopener noreferrer"
+                               class="w-full inline-flex items-center justify-center gap-2 bg-obsidian hover:bg-gold text-gold hover:text-obsidian border border-gold font-bold py-3.5 px-4 rounded-xl transition-colors text-sm sm:text-base">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                                <span>Demander conseil sur WhatsApp</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Service 2 : Retour Affectif -->
+                    <article class="flex flex-col justify-between bg-carddark rounded-3xl overflow-hidden border border-gold/25 hover:border-gold transition-all shadow-xl group">
+                        <div>
+                            <!-- Visuel rituel : Union sacrée & bougies d'amour -->
+                            <div class="relative h-44 bg-obsidian border-b border-gold/25 overflow-hidden">
+                                <svg viewBox="0 0 400 180" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" role="img" aria-label="Illustration rituelle d'union et de retour affectif">
+                                    <rect width="400" height="180" fill="#0a0a0a"/>
+                                    <circle cx="200" cy="90" r="80" fill="#facc15" opacity="0.12"/>
+                                    <!-- Deux anneaux sacrés entrelacés -->
+                                    <circle cx="178" cy="90" r="34" fill="none" stroke="#d4af37" stroke-width="3"/>
+                                    <circle cx="222" cy="90" r="34" fill="none" stroke="#facc15" stroke-width="3"/>
+                                    <!-- Flammes rituelles -->
+                                    <path d="M125 65 Q132 80 125 90 Q118 80 125 65 Z" fill="#facc15" class="flame-anim"/>
+                                    <rect x="118" y="92" width="14" height="36" rx="2" fill="#fef3c7"/>
+                                    <path d="M275 65 Q282 80 275 90 Q268 80 275 65 Z" fill="#facc15" class="flame-anim"/>
+                                    <rect x="268" y="92" width="14" height="36" rx="2" fill="#fef3c7"/>
+                                </svg>
+                                <span class="absolute top-3 left-3 bg-obsidian/90 border border-gold/40 text-gold text-xs font-bold px-3 py-1 rounded-full">Union & Harmonie</span>
+                            </div>
+                            <div class="p-7 sm:p-8 pb-4">
+                                <h3 class="font-serif text-xl sm:text-2xl font-bold text-white mb-3">
+                                    Retour Affectif & Harmonie du Couple
+                                </h3>
+                                <p class="text-gray-300 text-sm sm:text-base leading-relaxed">
+                                    Reconquête de l'être aimé, apaisement des tensions conjugales, fidélité durable, mariage et éloignement des personnes nuisibles à votre foyer.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="p-7 sm:p-8 pt-4">
+                            <a href="https://wa.me/233576514924?text=Bonjour%20Ma%C3%AEtre%20F%C3%A2%20Olouwo%20ASH%C3%8AWA%2C%20je%20souhaite%20demander%20conseil%20concernant%20un%20Retour%20Affectif%20/%20Couple." 
+                               target="_blank" rel="noopener noreferrer"
+                               class="w-full inline-flex items-center justify-center gap-2 bg-obsidian hover:bg-gold text-gold hover:text-obsidian border border-gold font-bold py-3.5 px-4 rounded-xl transition-colors text-sm sm:text-base">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                                <span>Demander conseil sur WhatsApp</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Service 3 : Protection Spirituelle -->
+                    <article class="flex flex-col justify-between bg-carddark rounded-3xl overflow-hidden border border-gold/25 hover:border-gold transition-all shadow-xl group">
+                        <div>
+                            <!-- Visuel rituel : Bouclier protecteur Vodou & œil vigilant -->
+                            <div class="relative h-44 bg-obsidian border-b border-gold/25 overflow-hidden">
+                                <svg viewBox="0 0 400 180" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" role="img" aria-label="Illustration d'un bouclier spirituel de protection et désenvoûtement">
+                                    <rect width="400" height="180" fill="#0a0a0a"/>
+                                    <circle cx="200" cy="90" r="82" fill="#d4af37" opacity="0.14"/>
+                                    <!-- Bouclier sacré -->
+                                    <path d="M200 32 L252 54 V96 C252 128 228 148 200 158 C172 148 148 128 148 96 V54 Z" fill="#18181b" stroke="#facc15" stroke-width="3"/>
+                                    <!-- Symbole solaire protecteur au centre -->
+                                    <circle cx="200" cy="92" r="18" fill="none" stroke="#d4af37" stroke-width="2.5"/>
+                                    <circle cx="200" cy="92" r="6" fill="#facc15"/>
+                                </svg>
+                                <span class="absolute top-3 left-3 bg-obsidian/90 border border-gold/40 text-gold text-xs font-bold px-3 py-1 rounded-full">Bouclier Vodou</span>
+                            </div>
+                            <div class="p-7 sm:p-8 pb-4">
+                                <h3 class="font-serif text-xl sm:text-2xl font-bold text-white mb-3">
+                                    Protection Spirituelle & Désenvoûtement
+                                </h3>
+                                <p class="text-gray-300 text-sm sm:text-base leading-relaxed">
+                                    Bouclier puissant contre le mauvais œil, la jalousie, les attaques occultes et les énergies négatives pour retrouver paix intérieure et sécurité familiale.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="p-7 sm:p-8 pt-4">
+                            <a href="https://wa.me/233576514924?text=Bonjour%20Ma%C3%AEtre%20F%C3%A2%20Olouwo%20ASH%C3%8AWA%2C%20je%20souhaite%20demander%20conseil%20pour%20une%20Protection%20Spirituelle%20/%20D%C3%A9senvo%C3%BBtement." 
+                               target="_blank" rel="noopener noreferrer"
+                               class="w-full inline-flex items-center justify-center gap-2 bg-obsidian hover:bg-gold text-gold hover:text-obsidian border border-gold font-bold py-3.5 px-4 rounded-xl transition-colors text-sm sm:text-base">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                                <span>Demander conseil sur WhatsApp</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Service 4 : Chance & Prospérité -->
+                    <article class="flex flex-col justify-between bg-carddark rounded-3xl overflow-hidden border border-gold/25 hover:border-gold transition-all shadow-xl group">
+                        <div>
+                            <!-- Visuel rituel : Calebasse d'abondance et rayons dorés -->
+                            <div class="relative h-44 bg-obsidian border-b border-gold/25 overflow-hidden">
+                                <svg viewBox="0 0 400 180" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" role="img" aria-label="Illustration rituelle de prospérité, calebasse sacrée et rayons de chance">
+                                    <rect width="400" height="180" fill="#0a0a0a"/>
+                                    <circle cx="200" cy="80" r="85" fill="#facc15" opacity="0.16"/>
+                                    <!-- Rayons de lumière -->
+                                    <g stroke="#d4af37" stroke-width="2" opacity="0.6">
+                                        <line x1="200" y1="22" x2="200" y2="42"/>
+                                        <line x1="150" y1="35" x2="162" y2="52"/>
+                                        <line x1="250" y1="35" x2="238" y2="52"/>
+                                    </g>
+                                    <!-- Calebasse sacrée d'abondance -->
+                                    <path d="M145 92 C145 135, 255 135, 255 92 Z" fill="#1c1917" stroke="#facc15" stroke-width="3"/>
+                                    <ellipse cx="200" cy="92" rx="55" ry="12" fill="#292524" stroke="#d4af37" stroke-width="2"/>
+                                    <!-- Cauris et pépites d'or dans la calebasse -->
+                                    <circle cx="185" cy="90" r="6" fill="#facc15"/>
+                                    <circle cx="202" cy="88" r="7" fill="#fde047"/>
+                                    <circle cx="218" cy="91" r="6" fill="#d4af37"/>
+                                </svg>
+                                <span class="absolute top-3 left-3 bg-obsidian/90 border border-gold/40 text-gold text-xs font-bold px-3 py-1 rounded-full">Abondance & Réussite</span>
+                            </div>
+                            <div class="p-7 sm:p-8 pb-4">
+                                <h3 class="font-serif text-xl sm:text-2xl font-bold text-white mb-3">
+                                    Chance, Prospérité & Réussite
+                                </h3>
+                                <p class="text-gray-300 text-sm sm:text-base leading-relaxed">
+                                    Ouverture des portes financières, attraction de clientèle pour les commerçants et entrepreneurs, réussite aux examens, concours et évolution de carrière.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="p-7 sm:p-8 pt-4">
+                            <a href="https://wa.me/233576514924?text=Bonjour%20Ma%C3%AEtre%20F%C3%A2%20Olouwo%20ASH%C3%8AWA%2C%20je%20souhaite%20demander%20conseil%20pour%20la%20Chance%20et%20la%20R%C3%A9ussite%20Professionnelle." 
+                               target="_blank" rel="noopener noreferrer"
+                               class="w-full inline-flex items-center justify-center gap-2 bg-obsidian hover:bg-gold text-gold hover:text-obsidian border border-gold font-bold py-3.5 px-4 rounded-xl transition-colors text-sm sm:text-base">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                                <span>Demander conseil sur WhatsApp</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Service 5 : Purification & Déblocage -->
+                    <article class="flex flex-col justify-between bg-carddark rounded-3xl overflow-hidden border border-gold/25 hover:border-gold transition-all shadow-xl group">
+                        <div>
+                            <!-- Visuel rituel : Clé sacrée & fumigation purificatrice -->
+                            <div class="relative h-44 bg-obsidian border-b border-gold/25 overflow-hidden">
+                                <svg viewBox="0 0 400 180" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" role="img" aria-label="Illustration rituelle de purification et de clé de déblocage">
+                                    <rect width="400" height="180" fill="#0a0a0a"/>
+                                    <circle cx="200" cy="90" r="80" fill="#d4af37" opacity="0.14"/>
+                                    <!-- Clé ancestrale dorée -->
+                                    <circle cx="165" cy="90" r="24" fill="none" stroke="#facc15" stroke-width="4"/>
+                                    <circle cx="165" cy="90" r="12" fill="none" stroke="#d4af37" stroke-width="2"/>
+                                    <line x1="189" y1="90" x2="262" y2="90" stroke="#facc15" stroke-width="4" stroke-linecap="round"/>
+                                    <line x1="238" y1="90" x2="238" y2="108" stroke="#facc15" stroke-width="4" stroke-linecap="round"/>
+                                    <line x1="255" y1="90" x2="255" y2="112" stroke="#facc15" stroke-width="4" stroke-linecap="round"/>
+                                </svg>
+                                <span class="absolute top-3 left-3 bg-obsidian/90 border border-gold/40 text-gold text-xs font-bold px-3 py-1 rounded-full">Ouverture des Voies</span>
+                            </div>
+                            <div class="p-7 sm:p-8 pb-4">
+                                <h3 class="font-serif text-xl sm:text-2xl font-bold text-white mb-3">
+                                    Purification & Déblocage de Situation
+                                </h3>
+                                <p class="text-gray-300 text-sm sm:text-base leading-relaxed">
+                                    Nettoyage énergétique profond des personnes, habitations et lieux de travail pour lever la poisse persistante et relancer vos projets bloqués.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="p-7 sm:p-8 pt-4">
+                            <a href="https://wa.me/233576514924?text=Bonjour%20Ma%C3%AEtre%20F%C3%A2%20Olouwo%20ASH%C3%8AWA%2C%20je%20souhaite%20demander%20conseil%20pour%20une%20Purification%20et%20un%20D%C3%A9blocage." 
+                               target="_blank" rel="noopener noreferrer"
+                               class="w-full inline-flex items-center justify-center gap-2 bg-obsidian hover:bg-gold text-gold hover:text-obsidian border border-gold font-bold py-3.5 px-4 rounded-xl transition-colors text-sm sm:text-base">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                                <span>Demander conseil sur WhatsApp</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Carte Appel Direct Personnalisé -->
+                    <article class="flex flex-col justify-between bg-gradient-to-br from-gold-dark/30 via-carddark to-obsidian rounded-3xl p-7 sm:p-8 border-2 border-gold shadow-xl">
+                        <div>
+                            <div class="w-16 h-16 rounded-2xl bg-gold flex items-center justify-center text-obsidian mb-6 shadow-lg shadow-gold/25">
+                                <i class="fa-solid fa-comments text-3xl"></i>
+                            </div>
+                            <h3 class="font-serif text-2xl font-bold text-gold mb-4">
+                                Une Situation Particulière ?
+                            </h3>
+                            <p class="text-gray-200 text-sm sm:text-base leading-relaxed mb-6">
+                                Votre problème ne figure pas dans cette liste ? Exposez directement votre cas à <strong class="text-white">Maître Fâ Olouwo ASHÊWA</strong> par message WhatsApp ou Email pour une étude confidentielle sur mesure.
+                            </p>
+                            <div class="p-4 rounded-2xl bg-obsidian/70 border border-gold/30 text-xs text-gray-300 space-y-1.5 mb-6">
+                                <p><i class="fa-brands fa-whatsapp text-gold mr-2"></i>WhatsApp : +233 57 651 4924</p>
+                                <p class="break-all"><i class="fa-solid fa-envelope text-gold mr-2"></i>maitre.fa.olouwoashewa@gmail.com</p>
+                            </div>
+                        </div>
+                        <a href="https://wa.me/233576514924?text=Bonjour%20Ma%C3%AEtre%20F%C3%A2%20Olouwo%20ASH%C3%8AWA%2C%20j'ai%20une%20situation%20particuli%C3%A8re%20%C3%A0%20vous%20confier." 
+                           target="_blank" rel="noopener noreferrer"
+                           class="w-full inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-light text-obsidian font-extrabold py-4 px-4 rounded-xl transition-colors text-sm sm:text-base shadow-lg shadow-gold/20">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>Écrire au Maître maintenant</span>
+                        </a>
+                    </article>
+
+                </div>
+
+                <!-- ==================== GALERIE IMMERSIVE : TRADITION & RITUELS SACRÉS ==================== -->
+                <div class="mt-24 pt-16 border-t border-gold/25">
+                    <div class="text-center max-w-3xl mx-auto mb-12">
+                        <span class="text-gold font-bold uppercase tracking-widest text-sm">Héritage & Cérémonies</span>
+                        <h3 class="font-serif text-2xl sm:text-4xl font-bold text-white mt-2 mb-3">
+                            Tradition Vodou & Rituels Sacrés
+                        </h3>
+                        <p class="text-gray-300 text-sm sm:text-base">
+                            Aperçu de l'univers spirituel ancestral dans lequel officie Maître Fâ Olouwo ASHÊWA pour la résolution de vos demandes.
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <!-- Scène 1 : Prêtre en méditation et invocation nocturne -->
+                        <div class="bg-carddark rounded-3xl overflow-hidden border border-gold/30 shadow-xl">
+                            <svg viewBox="0 0 400 260" class="w-full h-auto block" role="img" aria-label="Personnage pratiquant un rituel d'invocation spirituelle à la lueur des flammes sacrées">
+                                <rect width="400" height="260" fill="#070707"/>
+                                <circle cx="200" cy="115" r="105" fill="#d4af37" opacity="0.16"/>
+                                <!-- Lune sacrée -->
+                                <path d="M315 45 A24 24 0 1 0 335 72 A19 19 0 1 1 315 45 Z" fill="#facc15" opacity="0.8"/>
+                                <!-- Silhouette du pratiquant en prière / rituel -->
+                                <circle cx="200" cy="92" r="24" fill="#1c1917" stroke="#d4af37" stroke-width="2"/>
+                                <path d="M178 82 Q200 66 222 82" fill="#d4af37"/>
+                                <path d="M135 220 C142 150, 165 125, 200 125 C235 125, 258 150, 265 220 Z" fill="#141416" stroke="#facc15" stroke-width="2"/>
+                                <!-- Bras levés tenant le bâton rituel Assen -->
+                                <line x1="152" y1="75" x2="152" y2="225" stroke="#d4af37" stroke-width="3.5"/>
+                                <polygon points="152,55 164,75 140,75" fill="#facc15"/>
+                                <!-- Brasier sacré devant le pratiquant -->
+                                <path d="M172 220 Q200 235 228 220 L220 202 H180 Z" fill="#292524" stroke="#d4af37" stroke-width="1.5"/>
+                                <path d="M200 165 Q214 185 200 200 Q186 185 200 165 Z" fill="#facc15" class="flame-anim"/>
+                                <path d="M190 176 Q198 190 190 200 Q182 190 190 176 Z" fill="#fde047" class="flame-anim"/>
+                            </svg>
+                            <div class="p-6">
+                                <h4 class="font-serif text-lg font-bold text-gold mb-1">Invocation & Cérémonie Nocturne</h4>
+                                <p class="text-gray-400 text-sm">Rituels accomplis aux heures sacrées pour solliciter la faveur des ancêtres et des forces bienveillantes.</p>
+                            </div>
+                        </div>
+
+                        <!-- Scène 2 : Pratiquant lançant les cauris et les noix de palme sacrées -->
+                        <div class="bg-carddark rounded-3xl overflow-hidden border border-gold/30 shadow-xl">
+                            <svg viewBox="0 0 400 260" class="w-full h-auto block" role="img" aria-label="Pratiquant officiant devant la natte rituelle avec cauris, calebasse et offrandes">
+                                <rect width="400" height="260" fill="#070707"/>
+                                <circle cx="200" cy="130" r="110" fill="#b4860b" opacity="0.16"/>
+                                <!-- Natte traditionnelle -->
+                                <polygon points="60,235 120,175 280,175 340,235" fill="#1c1917" stroke="#d4af37" stroke-width="2"/>
+                                <!-- Pratiquant agenouillé en tenue traditionnelle -->
+                                <circle cx="200" cy="86" r="22" fill="#27201c" stroke="#facc15" stroke-width="2"/>
+                                <path d="M150 185 C155 130, 175 112, 200 112 C225 112, 245 130, 250 185 Z" fill="#18181b" stroke="#d4af37" stroke-width="2.5"/>
+                                <path d="M182 114 Q200 148 218 114" fill="none" stroke="#facc15" stroke-width="3" stroke-dasharray="4 3"/>
+                                <!-- Cauris jetés sur la natte -->
+                                <g fill="#fef9c3" stroke="#854d0e" stroke-width="1">
+                                    <ellipse cx="165" cy="205" rx="8" ry="5"/>
+                                    <ellipse cx="192" cy="212" rx="8" ry="5"/>
+                                    <ellipse cx="218" cy="204" rx="8" ry="5"/>
+                                    <ellipse cx="238" cy="214" rx="8" ry="5"/>
+                                </g>
+                            </svg>
+                            <div class="p-6">
+                                <h4 class="font-serif text-lg font-bold text-gold mb-1">Lecture des Cauris & Offrandes</h4>
+                                <p class="text-gray-400 text-sm">Interprétation minutieuse des messages sacrés sur la natte rituelle pour apporter des réponses exactes.</p>
+                            </div>
+                        </div>
+
+                        <!-- Scène 3 : Cercle de purification et bénédiction -->
+                        <div class="bg-carddark rounded-3xl overflow-hidden border border-gold/30 shadow-xl">
+                            <svg viewBox="0 0 400 260" class="w-full h-auto block" role="img" aria-label="Cercle sacré de protection et bénédiction spirituelle">
+                                <rect width="400" height="260" fill="#070707"/>
+                                <circle cx="200" cy="130" r="100" fill="#facc15" opacity="0.14"/>
+                                <!-- Cercle de protection tracé au kaolin et poudre d'or -->
+                                <ellipse cx="200" cy="205" rx="135" ry="32" fill="none" stroke="#facc15" stroke-width="3" stroke-dasharray="10 6"/>
+                                <ellipse cx="200" cy="205" rx="105" ry="22" fill="none" stroke="#d4af37" stroke-width="1.5"/>
+                                <!-- Deux silhouettes rituelles en harmonie -->
+                                <circle cx="172" cy="105" r="18" fill="#1c1917" stroke="#d4af37" stroke-width="2"/>
+                                <path d="M138 198 C142 145, 155 128, 172 128 C189 128, 200 145, 202 198 Z" fill="#141416" stroke="#d4af37" stroke-width="2"/>
+                                
+                                <circle cx="228" cy="105" r="18" fill="#1c1917" stroke="#facc15" stroke-width="2"/>
+                                <path d="M198 198 C200 145, 211 128, 228 128 C245 128, 258 145, 262 198 Z" fill="#141416" stroke="#facc15" stroke-width="2"/>
+                                <!-- Rayonnement doré au-dessus -->
+                                <path d="M200 42 L206 62 L226 62 L210 74 L216 94 L200 82 L184 94 L190 74 L174 62 L194 62 Z" fill="#facc15" opacity="0.85"/>
+                            </svg>
+                            <div class="p-6">
+                                <h4 class="font-serif text-lg font-bold text-gold mb-1">Cercle de Protection & Purification</h4>
+                                <p class="text-gray-400 text-sm">Rituels d'élévation et de purification pour entourer vous et vos proches d'une protection durable.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Appel à l'action sous la galerie -->
+                    <div class="mt-10 text-center">
+                        <a href="https://wa.me/233576514924?text=Bonjour%20Ma%C3%AEtre%20F%C3%A2%20Olouwo%20ASH%C3%8AWA%2C%20je%20souhaite%20b%C3%A9n%C3%A9ficier%20de%20votre%20aide%20spirituelle." 
+                           target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-3 bg-gradient-to-r from-gold-light via-gold to-gold-dark hover:brightness-110 text-obsidian font-extrabold px-8 py-4 rounded-2xl shadow-lg shadow-gold/25 transition-all">
+                            <i class="fa-brands fa-whatsapp text-2xl"></i>
+                            <span>Consulter Maître Fâ Olouwo ASHÊWA maintenant</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 4. SECTION TÉMOIGNAGES ==================== -->
+        <section id="temoignages" class="py-20 sm:py-28 bg-charcoal border-y border-gold/20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="text-gold font-bold uppercase tracking-widest text-sm">Retours d'Expérience</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white mt-2 mb-4">
+                        Ils ont retrouvé la paix et la réussite
+                    </h2>
+                    <p class="text-gray-300 text-base sm:text-lg">
+                        Témoignages authentiques de personnes accompagnées à distance et en consultation par Maître Fâ Olouwo ASHÊWA.
+                    </p>
+                </div>
+
+                <!-- Grille des Témoignages -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    
+                    <!-- Témoignage 1 -->
+                    <div class="bg-obsidian rounded-3xl p-7 sm:p-8 border border-gold/25 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-1 text-gold-light mb-4" aria-label="Note de 5 étoiles sur 5">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="text-gray-200 italic leading-relaxed mb-6">
+                                « Après 8 mois de séparation difficile, j'ai contacté Maître Fâ Olouwo ASHÊWA sur WhatsApp. Sa consultation du Fâ a tout de suite cerné l'origine du blocage. En moins de deux semaines, mon compagnon est revenu avec des intentions sincères. Merci infiniment pour votre sérieux. »
+                            </p>
+                        </div>
+                        <div class="flex items-center gap-3 pt-4 border-t border-gray-800">
+                            <div class="w-10 h-10 rounded-full bg-gold/20 text-gold font-bold flex items-center justify-center">S</div>
+                            <div>
+                                <p class="font-bold text-white text-sm">Sandrine M.</p>
+                                <p class="text-xs text-gray-400">Lyon, France • Retour affectif</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Témoignage 2 -->
+                    <div class="bg-obsidian rounded-3xl p-7 sm:p-8 border border-gold/25 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-1 text-gold-light mb-4" aria-label="Note de 5 étoiles sur 5">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="text-gray-200 italic leading-relaxed mb-6">
+                                « Mon commerce traversait une période de blocage inexplicable malgré tous mes efforts. Grâce au rituel de purification et d'ouverture de chance du Maître, l'activité a repris de plus belle et j'ai signé deux contrats majeurs ce mois-ci. »
+                            </p>
+                        </div>
+                        <div class="flex items-center gap-3 pt-4 border-t border-gray-800">
+                            <div class="w-10 h-10 rounded-full bg-gold/20 text-gold font-bold flex items-center justify-center">K</div>
+                            <div>
+                                <p class="font-bold text-white text-sm">Koffi A.</p>
+                                <p class="text-xs text-gray-400">Abidjan, Côte d'Ivoire • Déblocage & Affaires</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Témoignage 3 -->
+                    <div class="bg-obsidian rounded-3xl p-7 sm:p-8 border border-gold/25 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-1 text-gold-light mb-4" aria-label="Note de 5 étoiles sur 5">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="text-gray-200 italic leading-relaxed mb-6">
+                                « Un homme d'une grande écoute, honnête et très respectueux. J'ai apprécié sa discrétion et la clarté de ses explications lors de la consultation à distance. Je me sens enfin protégé et serein dans mon quotidien. »
+                            </p>
+                        </div>
+                        <div class="flex items-center gap-3 pt-4 border-t border-gray-800">
+                            <div class="w-10 h-10 rounded-full bg-gold/20 text-gold font-bold flex items-center justify-center">M</div>
+                            <div>
+                                <p class="font-bold text-white text-sm">Marc-Antoine D.</p>
+                                <p class="text-xs text-gray-400">Bruxelles, Belgique • Protection spirituelle</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 5. SECTION CONTACT & CONVERSION ==================== -->
+        <section id="contact" class="py-20 sm:py-28 bg-obsidian">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="text-gold font-bold uppercase tracking-widest text-sm">Contact Direct</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white mt-2 mb-4">
+                        Contactez Maître Fâ Olouwo ASHÊWA
+                    </h2>
+                    <p class="text-gray-300 text-base sm:text-lg">
+                        Ne restez pas seul face à vos difficultés. Écrivez directement sur WhatsApp ou par Email pour obtenir une réponse rapide et confidentielle.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+                    
+                    <!-- Colonne Coordonnées Directes (5 colonnes) -->
+                    <div class="lg:col-span-5 space-y-6">
+                        
+                        <!-- Carte WhatsApp Direct -->
+                        <div class="bg-carddark rounded-3xl p-6 sm:p-8 border-2 border-gold shadow-xl">
+                            <div class="flex items-center gap-4 mb-4">
+                                <div class="w-14 h-14 rounded-2xl bg-gold text-obsidian flex items-center justify-center shrink-0">
+                                    <i class="fa-brands fa-whatsapp text-3xl"></i>
+                                </div>
+                                <div>
+                                    <span class="text-xs uppercase tracking-wider text-gold font-bold">Contact Prioritaire (24h/24)</span>
+                                    <h3 class="font-serif text-xl font-bold text-white">WhatsApp Direct</h3>
+                                </div>
+                            </div>
+                            <p class="text-gray-300 text-sm mb-4">
+                                Cliquez ci-dessous pour démarrer une discussion instantanée ou envoyer un message vocal au Maître :
+                            </p>
+                            <a href="https://wa.me/233576514924?text=Bonjour%20Ma%C3%AEtre%20F%C3%A2%20Olouwo%20ASH%C3%8AWA%2C%20je%20vous%20contacte%20depuis%20votre%20site%20internet." 
+                               target="_blank" rel="noopener noreferrer"
+                               class="w-full flex items-center justify-center gap-2 bg-gradient-to-r from-gold-light via-gold to-gold-dark hover:brightness-110 text-obsidian font-extrabold py-4 px-5 rounded-xl text-base sm:text-lg shadow-lg transition-all">
+                                <i class="fa-brands fa-whatsapp text-xl"></i>
+                                <span>+233 57 651 4924</span>
+                            </a>
+                            <button type="button" onclick="copierTexte('+233576514924', 'Numéro WhatsApp copié !')"
+                                    class="mt-3 w-full text-center text-xs text-gray-400 hover:text-gold py-1.5 transition-colors">
+                                <i class="fa-regular fa-copy mr-1"></i> Copier le numéro (+233 57 651 4924)
+                            </button>
+                        </div>
+
+                        <!-- Carte Email Direct -->
+                        <div class="bg-carddark rounded-3xl p-6 sm:p-8 border border-gold/30 shadow-xl">
+                            <div class="flex items-center gap-4 mb-4">
+                                <div class="w-14 h-14 rounded-2xl bg-gold/15 border border-gold/40 text-gold flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-envelope text-2xl"></i>
+                                </div>
+                                <div>
+                                    <span class="text-xs uppercase tracking-wider text-gray-400 font-semibold">Messagerie Électronique</span>
+                                    <h3 class="font-serif text-xl font-bold text-white">Email Officiel</h3>
+                                </div>
+                            </div>
+                            <p class="text-gray-300 text-sm mb-4">
+                                Pour expliquer votre situation en détail par écrit :
+                            </p>
+                            <a href="mailto:maitre.fa.olouwoashewa@gmail.com?subject=Demande%20de%20consultation%20-%20F%C3%A2%20Olouwo%20ASH%C3%8AWA"
+                               class="w-full flex items-center justify-center gap-2 bg-obsidian hover:bg-zinc-900 text-gold border border-gold font-bold py-3.5 px-4 rounded-xl text-sm sm:text-base break-all transition-colors">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                <span>maitre.fa.olouwoashewa@gmail.com</span>
+                            </a>
+                            <button type="button" onclick="copierTexte('maitre.fa.olouwoashewa@gmail.com', 'Adresse email copiée !')"
+                                    class="mt-3 w-full text-center text-xs text-gray-400 hover:text-gold py-1.5 transition-colors">
+                                <i class="fa-regular fa-copy mr-1"></i> Copier l'adresse email
+                            </button>
+                        </div>
+
+                        <!-- Disponibilité & Confidentialité -->
+                        <div class="bg-charcoal/80 rounded-2xl p-5 border border-white/10 text-sm text-gray-300 space-y-2">
+                            <p class="flex items-center gap-2"><i class="fa-regular fa-clock text-gold"></i> <span><strong>Disponibilité :</strong> Tous les jours (7j/7), de 07h00 à 23h00.</span></p>
+                            <p class="flex items-center gap-2"><i class="fa-solid fa-lock text-gold"></i> <span><strong>Confidentialité :</strong> Aucune donnée n'est partagée.</span></p>
+                        </div>
+                    </div>
+
+                    <!-- Colonne Formulaire Interactif (7 colonnes) -->
+                    <div class="lg:col-span-7 bg-carddark rounded-3xl p-7 sm:p-10 border border-gold/30 shadow-2xl">
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white mb-2">
+                            Préparer votre message direct
+                        </h3>
+                        <p class="text-gray-400 text-sm sm:text-base mb-6">
+                            Remplissez ces informations et choisissez l'envoi instantané vers <strong class="text-gold">WhatsApp</strong> ou par <strong class="text-gold">Email</strong> en un clic.
+                        </p>
+
+                        <form id="contact-form" class="space-y-5" novalidate>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="client-nom" class="block text-sm font-semibold text-gray-200 mb-2">Votre Prénom ou Nom *</label>
+                                    <input type="text" id="client-nom" name="nom" required placeholder="Ex : Jean / Fatou"
+                                           class="w-full px-4 py-3.5 rounded-xl bg-obsidian border border-gray-700 focus:border-gold focus:ring-2 focus:ring-gold/40 text-white placeholder-gray-500 outline-none transition-all">
+                                </div>
+                                <div>
+                                    <label for="client-pays" class="block text-sm font-semibold text-gray-200 mb-2">Votre Pays / Ville</label>
+                                    <input type="text" id="client-pays" name="pays" placeholder="Ex : France, Togo, Côte d'Ivoire..."
+                                           class="w-full px-4 py-3.5 rounded-xl bg-obsidian border border-gray-700 focus:border-gold focus:ring-2 focus:ring-gold/40 text-white placeholder-gray-500 outline-none transition-all">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="client-service" class="block text-sm font-semibold text-gray-200 mb-2">Domaine de votre demande *</label>
+                                <select id="client-service" name="service"
+                                        class="w-full px-4 py-3.5 rounded-xl bg-obsidian border border-gray-700 focus:border-gold focus:ring-2 focus:ring-gold/40 text-white outline-none transition-all">
+                                    <option value="Consultation et divination du Fâ">Consultation et divination du Fâ</option>
+                                    <option value="Retour affectif et harmonie du couple">Retour affectif et harmonie du couple</option>
+                                    <option value="Protection spirituelle et désenvoûtement">Protection spirituelle et désenvoûtement</option>
+                                    <option value="Chance, prospérité et réussite professionnelle">Chance, prospérité et réussite professionnelle</option>
+                                    <option value="Purification et déblocage de situation">Purification et déblocage de situation</option>
+                                    <option value="Autre demande confidentielle">Autre demande confidentielle</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="client-message" class="block text-sm font-semibold text-gray-200 mb-2">Expliquez brièvement votre situation *</label>
+                                <textarea id="client-message" name="message" rows="4" required placeholder="Décrivez votre besoin en toute confiance..."
+                                          class="w-full px-4 py-3.5 rounded-xl bg-obsidian border border-gray-700 focus:border-gold focus:ring-2 focus:ring-gold/40 text-white placeholder-gray-500 outline-none transition-all"></textarea>
+                            </div>
+
+                            <!-- Zone de notification personnalisée (remplace alert()) -->
+                            <div id="form-feedback" role="status" aria-live="polite" class="hidden p-4 rounded-xl text-sm font-medium"></div>
+
+                            <!-- Deux boutons d'envoi direct : WhatsApp ou Email -->
+                            <div class="pt-2 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <button type="button" id="btn-send-whatsapp"
+                                        class="w-full inline-flex items-center justify-center gap-2 bg-gradient-to-r from-gold-light via-gold to-gold-dark hover:brightness-110 text-obsidian font-extrabold py-4 px-5 rounded-xl shadow-lg shadow-gold/20 transition-all cursor-pointer">
+                                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                                    <span>Envoyer sur WhatsApp</span>
+                                </button>
+
+                                <button type="button" id="btn-send-email"
+                                        class="w-full inline-flex items-center justify-center gap-2 bg-obsidian hover:bg-zinc-900 text-gold border-2 border-gold font-bold py-4 px-5 rounded-xl transition-all cursor-pointer">
+                                    <i class="fa-solid fa-envelope text-lg"></i>
+                                    <span>Envoyer par Email</span>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== PIED DE PAGE (FOOTER) ==================== -->
+    <footer class="bg-charcoal border-t border-gold/30 pt-14 pb-24 sm:pb-14">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-gray-800">
+                
+                <!-- Colonne 1 : Marque -->
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 rounded-full bg-gold text-obsidian flex items-center justify-center">
+                            <i class="fa-solid fa-sun"></i>
+                        </div>
+                        <span class="font-serif font-bold text-xl text-gold">Fâ Olouwo ASHÊWA</span>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Marabout très puissant du monde. Tradition authentique du Fâ, consultation spirituelle, retour affectif, protection et déblocage. Intervention sérieuse et confidentielle.
+                    </p>
+                </div>
+
+                <!-- Colonne 2 : Liens Rapides -->
+                <div>
+                    <h4 class="font-serif font-bold text-white text-base uppercase tracking-wider mb-4">Navigation</h4>
+                    <ul class="space-y-2.5 text-sm text-gray-400">
+                        <li><a href="#accueil" class="hover:text-gold transition-colors">Accueil</a></li>
+                        <li><a href="#a-propos" class="hover:text-gold transition-colors">À propos du Maître</a></li>
+                        <li><a href="#services" class="hover:text-gold transition-colors">Nos services</a></li>
+                        <li><a href="#temoignages" class="hover:text-gold transition-colors">Témoignages clients</a></li>
+                        <li><a href="#contact" class="hover:text-gold transition-colors">Contact direct</a></li>
+                    </ul>
+                </div>
+
+                <!-- Colonne 3 : Coordonnées Directes -->
+                <div>
+                    <h4 class="font-serif font-bold text-white text-base uppercase tracking-wider mb-4">Coordonnées Directes</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li>
+                            <a href="https://wa.me/233576514924" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 text-gray-300 hover:text-gold transition-colors">
+                                <i class="fa-brands fa-whatsapp text-gold text-lg"></i>
+                                <span>+233 57 651 4924</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="mailto:maitre.fa.olouwoashewa@gmail.com" class="flex items-center gap-3 text-gray-300 hover:text-gold transition-colors break-all">
+                                <i class="fa-solid fa-envelope text-gold text-base"></i>
+                                <span>maitre.fa.olouwoashewa@gmail.com</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-gray-500 gap-4">
+                <p>&copy; <span id="current-year">2026</span> Fâ Olouwo ASHÊWA — Tous droits réservés.</p>
+                <p>Consultation spirituelle et accompagnement traditionnel • Confidentialité garantie.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== BOUTON FLOTTANT WHATSAPP (EN BAS À DROITE) ==================== -->
+    <a href="https://wa.me/233576514924?text=Bonjour%20Ma%C3%AEtre%20F%C3%A2%20Olouwo%20ASH%C3%8AWA%2C%20je%20souhaite%20vous%20contacter." 
+       target="_blank" rel="noopener noreferrer"
+       aria-label="Contacter Maître Fâ Olouwo ASHÊWA sur WhatsApp"
+       class="fixed bottom-5 right-5 z-50 flex items-center gap-3 bg-gradient-to-r from-gold-light via-gold to-gold-dark text-obsidian font-extrabold px-5 py-3.5 rounded-full shadow-2xl shadow-black border-2 border-obsidian hover:scale-105 transition-transform focus:outline-none focus:ring-4 focus:ring-gold">
+        <i class="fa-brands fa-whatsapp text-2xl"></i>
+        <span class="text-sm sm:text-base">WhatsApp Direct</span>
+    </a>
+
+    <!-- Toast de notification pour la copie dans le presse-papiers -->
+    <div id="copy-toast" role="status" aria-live="polite" class="fixed bottom-20 right-5 z-50 hidden bg-charcoal text-gold border border-gold px-4 py-3 rounded-xl shadow-xl text-sm font-semibold">
+    </div>
+
+    <!-- ==================== JAVASCRIPT INTERACTIF ==================== -->
+    <script>
+        // Mise à jour automatique de l'année dans le pied de page
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Gestion du menu mobile (ouverture / fermeture accessible)
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        function toggleMobileMenu() {
+            const isHidden = mobileMenu.classList.contains('hidden');
+            if (isHidden) {
+                mobileMenu.classList.remove('hidden');
+                mobileMenuBtn.setAttribute('aria-expanded', 'true');
+                menuIcon.classList.remove('fa-bars');
+                menuIcon.classList.add('fa-xmark');
+            } else {
+                mobileMenu.classList.add('hidden');
+                mobileMenuBtn.setAttribute('aria-expanded', 'false');
+                menuIcon.classList.remove('fa-xmark');
+                menuIcon.classList.add('fa-bars');
+            }
+        }
+
+        mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+
+        // Fermer le menu mobile automatiquement lorsqu'on clique sur un lien
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                if (!mobileMenu.classList.contains('hidden')) {
+                    toggleMobileMenu();
+                }
+            });
+        });
+
+        // Fonction de copie dans le presse-papiers compatible iFrame (sans alert)
+        function copierTexte(texte, messageConfirmation) {
+            const tempInput = document.createElement('input');
+            tempInput.value = texte;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                afficherToast(messageConfirmation);
+            } catch (err) {
+                afficherToast('Coordonnée : ' + texte);
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        function afficherToast(message) {
+            const toast = document.getElementById('copy-toast');
+            toast.textContent = message;
+            toast.classList.remove('hidden');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 3000);
+        }
+
+        // Gestion du formulaire de contact avec redirection directe vers WhatsApp ou Email
+        const btnWhatsapp = document.getElementById('btn-send-whatsapp');
+        const btnEmail = document.getElementById('btn-send-email');
+        const feedbackBox = document.getElementById('form-feedback');
+
+        function afficherMessageFormulaire(texte, estErreur) {
+            feedbackBox.textContent = texte;
+            feedbackBox.classList.remove('hidden', 'bg-red-950', 'text-red-200', 'border-red-700', 'bg-gold/20', 'text-gold-light', 'border-gold');
+            if (estErreur) {
+                feedbackBox.classList.add('bg-red-950', 'text-red-200', 'border', 'border-red-700');
+            } else {
+                feedbackBox.classList.add('bg-gold/20', 'text-gold-light', 'border', 'border-gold');
+            }
+        }
+
+        function recupererDonneesFormulaire() {
+            const nom = document.getElementById('client-nom').value.trim();
+            const pays = document.getElementById('client-pays').value.trim();
+            const service = document.getElementById('client-service').value;
+            const message = document.getElementById('client-message').value.trim();
+
+            if (!nom || !message) {
+                afficherMessageFormulaire('Veuillez indiquer votre prénom/nom ainsi que votre message avant d’envoyer.', true);
+                return null;
+            }
+            return { nom, pays, service, message };
+        }
+
+        // Envoi vers WhatsApp (+233 57 651 4924)
+        btnWhatsapp.addEventListener('click', () => {
+            const data = recupererDonneesFormulaire();
+            if (!data) return;
+
+            const localisation = data.pays ? ` (${data.pays})` : '';
+            const texteComplet = `Bonjour Maître Fâ Olouwo ASHÊWA,\n\nJe m'appelle ${data.nom}${localisation}.\nDomaine : ${data.service}\n\nMa situation : ${data.message}`;
+            const urlWhatsapp = `https://wa.me/233576514924?text=${encodeURIComponent(texteComplet)}`;
+
+            afficherMessageFormulaire('Redirection vers WhatsApp en cours...', false);
+            window.open(urlWhatsapp, '_blank', 'noopener,noreferrer');
+        });
+
+        // Envoi vers Email (maitre.fa.olouwoashewa@gmail.com)
+        btnEmail.addEventListener('click', () => {
+            const data = recupererDonneesFormulaire();
+            if (!data) return;
+
+            const localisation = data.pays ? ` (${data.pays})` : '';
+            const sujet = `Consultation : ${data.service} - ${data.nom}`;
+            const corps = `Bonjour Maître Fâ Olouwo ASHÊWA,\n\nNom : ${data.nom}${localisation}\nDomaine concerné : ${data.service}\n\nMessage :\n${data.message}\n\nCordialement.`;
+            const urlMailto = `mailto:maitre.fa.olouwoashewa@gmail.com?subject=${encodeURIComponent(sujet)}&body=${encodeURIComponent(corps)}`;
+
+            afficherMessageFormulaire('Ouverture de votre messagerie email...', false);
+            window.location.href = urlMailto;
+        });
+    </script>
+</body>
+</html>
